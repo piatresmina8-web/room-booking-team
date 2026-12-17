@@ -1,2 +1,13 @@
-# room-booking-team
-A simple cloud-based room booking idea for university students
+# Room Booking Idea – Cloud Campus Ideas Repository
+
+## Problem
+(to be written)
+
+## Proposed Idea
+(to be written)
+
+## Target Users
+(to be written)
+
+## Benefits
+(to be written)
