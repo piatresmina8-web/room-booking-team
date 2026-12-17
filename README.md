@@ -17,3 +17,7 @@ Students often struggle to find and book an available study room or lab equipmen
 - Saves time by showing hall availability in one place instead of asking around.
 - Reduces confusion and schedule conflicts between lectures.
 - Cloud-based, so everyone sees the same up-to-date information on any device.(to be written)
+
+- ## Team Reflection
+
+Through this project we learned how GitHub helps a team work on the same files without overwriting each other. Issues helped us divide the tasks, branches gave each of us a safe place to work, and Pull Requests let us review each other's changes before merging them. The easiest step was creating the repository and writing the README, because it only needed the GitHub website. The most challenging step was the Pull Request and review process, since it was our first time approving and merging a teammate's work. Reviewing each other's changes made us read the work carefully and improve it. We now feel confident creating a repository, organising tasks and collaborating through Pull Requests.
